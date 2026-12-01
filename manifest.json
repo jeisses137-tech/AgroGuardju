@@ -1,0 +1,13 @@
+
+{
+    "name": "AgroGuard",
+    "short_name": "AgroGuard",
+    "description": "Tecnologia e inovação para o pequeno agricultor.",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f3f7f1",
+    "theme_color": "#174d2b",
+    "orientation": "portrait",
+    "lang": "pt-BR"
+}
