@@ -1,2 +1,0 @@
-# AgroGuardju
-julyanna
