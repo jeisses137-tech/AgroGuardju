@@ -1,0 +1,298 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f8f3;
+    color: #263b2c;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+.topo {
+    background: #174d2b;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 38px;
+}
+
+.marca h1 {
+    font-size: 27px;
+}
+
+.marca p {
+    font-size: 13px;
+    color: #d4e8d8;
+}
+
+.status {
+    background: #28663b;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* APRESENTAÇÃO */
+.apresentacao {
+    margin: 35px 0;
+    padding: 65px 35px;
+    background: linear-gradient(135deg, #174d2b, #39834c);
+    color: white;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: #d8efdc;
+    color: #174d2b;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.apresentacao h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.apresentacao p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e8f3e9;
+}
+
+/* BOTÕES */
+.botao {
+    display: inline-block;
+    background: #f2a900;
+    color: #263b2c;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #ffc533;
+    transform: translateY(-2px);
+}
+
+/* FUNCIONALIDADES */
+.recursos,
+.registro,
+.historico {
+    margin: 55px 0;
+}
+
+.recursos h2,
+.registro h2,
+.historico h2 {
+    text-align: center;
+    color: #174d2b;
+    margin-bottom: 25px;
+    font-size: 27px;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.recurso {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #e0e9df;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.recurso:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.09);
+}
+
+.recurso span {
+    font-size: 32px;
+}
+
+.recurso h3 {
+    color: #174d2b;
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.recurso p {
+    color: #657267;
+    font-size: 14px;
+}
+
+/* FORMULÁRIO */
+.registro {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.descricao {
+    text-align: center;
+    color: #68776b;
+    margin-bottom: 25px;
+}
+
+form {
+    max-width: 650px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: bold;
+    color: #174d2b;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd9ce;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fbfdfb;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #39834c;
+    border-color: transparent;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 22px;
+    width: 100%;
+}
+
+#mensagem {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* HISTÓRICO */
+#listaRegistros {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e0e9df;
+    overflow-wrap: anywhere;
+}
+
+/* AVISO */
+.aviso {
+    background: #e4f1e5;
+    border-left: 5px solid #39834c;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 45px 0;
+}
+
+.aviso h3 {
+    color: #174d2b;
+    margin-bottom: 10px;
+}
+
+/* RODAPÉ */
+footer {
+    background: #123c23;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+footer p + p {
+    color: #c9dfce;
+    margin-top: 5px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 800px) {
+    .grade {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .apresentacao h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 550px) {
+    .grade {
+        grid-template-columns: 1fr;
+    }
+
+    .topo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .apresentacao {
+        padding: 40px 20px;
+    }
+
+    .apresentacao h2 {
+        font-size: 25px;
+    }
+
+    .registro {
+        padding: 22px 16px;
+    }
+}
