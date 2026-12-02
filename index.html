@@ -4,168 +4,341 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#174d2b">
+    <meta name="theme-color" content="#123b2a">
+    <meta name="description" content="AgroGuard - Tecnologia e inovação a favor do pequeno agricultor.">
 
-    <title>AgroGuard | Agricultura Inteligente</title>
+    <title>AgroGuard | Gestão Inteligente do Campo</title>
 
-    <link rel="stylesheet" href="style.css">
-    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
 </head>
 
 <body>
 
-<header class="topo">
-    <div class="marca">
-        <span class="logo">🌱</span>
-        <div>
-            <h1>AgroGuard</h1>
-            <p>Tecnologia a favor do campo</p>
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="#inicio" class="brand">
+            <div class="brand-icon">🌱</div>
+            <div>
+                <strong>AgroGuard</strong>
+                <small>SMART AGRICULTURE</small>
+            </div>
+        </a>
+
+        <div class="menu-label">MENU PRINCIPAL</div>
+
+        <nav class="menu">
+            <a href="#inicio" class="menu-link active">
+                <span>▦</span> Visão geral
+            </a>
+
+            <a href="#registro" class="menu-link">
+                <span>＋</span> Novo registro
+            </a>
+
+            <a href="#categorias" class="menu-link">
+                <span>◈</span> Funcionalidades
+            </a>
+
+            <a href="#historico" class="menu-link">
+                <span>▤</span> Histórico
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="offline-card">
+                <span class="offline-icon">◉</span>
+                <div>
+                    <strong>Modo de operação</strong>
+                    <small id="statusSidebar">Verificando...</small>
+                </div>
+            </div>
+
+            <div class="sidebar-version">
+                AGROGUARD · VERSÃO 2.0
+            </div>
         </div>
-    </div>
 
-    <span id="conexao" class="status">Verificando conexão...</span>
-</header>
+    </aside>
 
-<main>
+    <main class="main-content">
 
-    <section class="apresentacao">
-        <span class="etiqueta">INOVAÇÃO NO AGRONEGÓCIO</span>
-        <h2>Cuidar da plantação ficou mais simples.</h2>
-        <p>
-            Registre imagens dos seus frutos e plantas,
-            acompanhe suas observações e mantenha seus
-            registros mesmo sem internet.
-        </p>
-        <a href="#registro" class="botao">Começar agora</a>
-    </section>
+        <header class="topbar">
+            <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button>
 
-    <section class="recursos">
-        <h2>Conheça as funcionalidades</h2>
+            <div>
+                <span class="breadcrumb">AGROGUARD / PAINEL</span>
+                <p class="topbar-subtitle">Tecnologia a favor do campo.</p>
+            </div>
 
-        <div class="grade">
-            <article class="recurso">
-                <span>🍎</span>
-                <h3>Identificação de frutos</h3>
-                <p>Registro e observação de diferentes frutos.</p>
-            </article>
+            <div class="connection">
+                <span class="connection-dot"></span>
+                <span id="statusConexao">Verificando conexão</span>
+            </div>
+        </header>
 
-            <article class="recurso">
-                <span>🌾</span>
-                <h3>Maturação</h3>
-                <p>Observação visual do estágio de maturação.</p>
-            </article>
+        <section class="content" id="inicio">
 
-            <article class="recurso">
-                <span>🐛</span>
-                <h3>Possíveis pragas</h3>
-                <p>Registro de sinais visuais associados a pragas.</p>
-            </article>
+            <div class="welcome">
+                <div>
+                    <span class="eyebrow">PAINEL DE CONTROLE</span>
+                    <h1>O campo merece um futuro mais inteligente.</h1>
+                    <p>
+                        Organize suas observações, registre imagens
+                        e acompanhe o desenvolvimento do seu cultivo.
+                    </p>
 
-            <article class="recurso">
-                <span>🍃</span>
-                <h3>Sinais de doenças</h3>
-                <p>Registro de possíveis alterações nas plantas.</p>
-            </article>
+                    <a href="#registro" class="primary-button">
+                        + Novo registro
+                    </a>
+                </div>
 
-            <article class="recurso">
-                <span>🌿</span>
-                <h3>Observação das plantas</h3>
-                <p>Acompanhamento visual do cultivo.</p>
-            </article>
+                <div class="welcome-art" aria-hidden="true">
+                    <div class="art-circle">🌿</div>
+                    <span class="art-caption">INOVAÇÃO QUE CULTIVA O FUTURO</span>
+                </div>
+            </div>
 
-            <article class="recurso">
-                <span>📸</span>
-                <h3>Registro de imagens</h3>
-                <p>Armazenamento de fotos para consultas futuras.</p>
-            </article>
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">SEUS DADOS</span>
+                    <h2>Resumo do cultivo</h2>
+                </div>
+                <span class="live-label">● Atualizado automaticamente</span>
+            </div>
 
-            <article class="recurso">
-                <span>📋</span>
-                <h3>Acompanhamento</h3>
-                <p>Organização do histórico de observações.</p>
-            </article>
-        </div>
-    </section>
+            <div class="stats-grid">
 
-    <section class="registro" id="registro">
-        <h2>📷 Registrar uma observação</h2>
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Registros realizados</span>
+                        <span class="stat-icon green">▤</span>
+                    </div>
+                    <strong id="totalRegistros">0</strong>
+                    <small>Fotografias cadastradas</small>
+                </article>
 
-        <p class="descricao">
-            Fotografe seu cultivo e informe a área
-            onde a imagem foi registrada.
-        </p>
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Áreas acompanhadas</span>
+                        <span class="stat-icon gold">⌖</span>
+                    </div>
+                    <strong id="totalAreas">0</strong>
+                    <small>Locais diferentes registrados</small>
+                </article>
 
-        <form id="formRegistro">
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Último registro</span>
+                        <span class="stat-icon sage">◷</span>
+                    </div>
+                    <strong id="ultimoRegistro">--</strong>
+                    <small>Data da última observação</small>
+                </article>
 
-            <label for="area">Área ou local do cultivo</label>
-            <input
-                type="text"
-                id="area"
-                placeholder="Ex.: Horta 01, Setor Norte"
-                required
-            >
+            </div>
 
-            <label for="categoria">Tipo de observação</label>
-            <select id="categoria" required>
-                <option value="">Selecione uma opção</option>
-                <option>Identificação de frutos</option>
-                <option>Avaliação da maturação</option>
-                <option>Possíveis pragas</option>
-                <option>Sinais de doenças</option>
-                <option>Observação das plantas</option>
-                <option>Registro de imagens</option>
-                <option>Acompanhamento do cultivo</option>
-            </select>
+            <section id="categorias" class="section-block">
 
-            <label for="foto">Fotografia do cultivo</label>
-            <input
-                type="file"
-                id="foto"
-                accept="image/*"
-                capture="environment"
-                required
-            >
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">RECURSOS DA PLATAFORMA</span>
+                        <h2>Funcionalidades</h2>
+                    </div>
+                </div>
 
-            <label for="observacao">Descrição (opcional)</label>
-            <textarea
-                id="observacao"
-                placeholder="Descreva o que você observou..."
-            ></textarea>
+                <div class="feature-grid">
 
-            <button type="submit" class="botao">
-                Salvar registro
-            </button>
+                    <article class="feature-card">
+                        <div class="feature-icon">🍎</div>
+                        <h3>Identificação de frutos</h3>
+                        <p>Registro e observação de diferentes frutos.</p>
+                    </article>
 
-            <p id="mensagem" role="status"></p>
-        </form>
-    </section>
+                    <article class="feature-card">
+                        <div class="feature-icon">🌾</div>
+                        <h3>Avaliação da maturação</h3>
+                        <p>Observação visual do estágio dos frutos.</p>
+                    </article>
 
-    <section class="historico">
-        <h2>📁 Histórico de registros</h2>
-        <div id="listaRegistros">
-            <p>Nenhum registro realizado ainda.</p>
-        </div>
-    </section>
+                    <article class="feature-card">
+                        <div class="feature-icon">🐛</div>
+                        <h3>Possíveis pragas</h3>
+                        <p>Registro de sinais visuais associados a pragas.</p>
+                    </article>
 
-    <section class="aviso">
-        <h3>Sobre a análise inteligente</h3>
-        <p>
-            Nesta versão do MVP, as imagens são armazenadas
-            no dispositivo. A análise automática por inteligência
-            artificial será integrada em uma etapa futura.
-            Os registros feitos sem internet permanecem salvos
-            para consulta posterior.
-        </p>
-    </section>
+                    <article class="feature-card">
+                        <div class="feature-icon">🍃</div>
+                        <h3>Sinais de doenças</h3>
+                        <p>Registro de possíveis alterações nas plantas.</p>
+                    </article>
 
-</main>
+                    <article class="feature-card">
+                        <div class="feature-icon">🌿</div>
+                        <h3>Observação das plantas</h3>
+                        <p>Acompanhamento visual do cultivo.</p>
+                    </article>
 
-<footer>
-    <p>AgroGuard © 2026</p>
-    <p>Tecnologia, inovação e valorização do pequeno agricultor.</p>
-</footer>
+                    <article class="feature-card">
+                        <div class="feature-icon">📸</div>
+                        <h3>Registro de imagens</h3>
+                        <p>Armazenamento de fotografias no dispositivo.</p>
+                    </article>
 
-<script src="script.js"></script>
+                    <article class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <h3>Histórico do cultivo</h3>
+                        <p>Organização das observações realizadas.</p>
+                    </article>
+
+                </div>
+            </section>
+
+            <section id="registro" class="section-block">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">ACOMPANHAMENTO</span>
+                        <h2>Novo registro</h2>
+                    </div>
+                </div>
+
+                <div class="form-card">
+
+                    <div class="form-intro">
+                        <div class="form-intro-icon">📷</div>
+                        <div>
+                            <h3>Registre seu cultivo</h3>
+                            <p>Preencha os dados e adicione uma fotografia.</p>
+                        </div>
+                    </div>
+
+                    <form id="formRegistro">
+
+                        <div class="form-grid">
+
+                            <div class="field">
+                                <label for="area">Área do cultivo</label>
+                                <input
+                                    type="text"
+                                    id="area"
+                                    placeholder="Ex.: Horta 01"
+                                    maxlength="80"
+                                    required
+                                >
+                            </div>
+
+                            <div class="field">
+                                <label for="categoria">Tipo de observação</label>
+                                <select id="categoria" required>
+                                    <option value="">Selecione uma categoria</option>
+                                    <option>Identificação de frutos</option>
+                                    <option>Avaliação da maturação</option>
+                                    <option>Possíveis pragas</option>
+                                    <option>Sinais de doenças</option>
+                                    <option>Observação das plantas</option>
+                                    <option>Registro de imagens</option>
+                                    <option>Acompanhamento do cultivo</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <div class="field">
+                            <label for="foto">Fotografia do cultivo</label>
+                            <input
+                                type="file"
+                                id="foto"
+                                accept="image/*"
+                                capture="environment"
+                                required
+                            >
+                            <small class="field-help">Imagem de até 10 MB.</small>
+                        </div>
+
+                        <div class="field">
+                            <label for="observacao">Descrição da observação</label>
+                            <textarea
+                                id="observacao"
+                                placeholder="Descreva o que você observou..."
+                                maxlength="1000"
+                            ></textarea>
+                        </div>
+
+                        <div class="form-footer">
+                            <p id="mensagem" role="status" aria-live="polite"></p>
+                            <button type="submit" class="primary-button" id="btnSalvar">
+                                Salvar observação →
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </section>
+
+            <section id="historico" class="section-block">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">ACERVO DIGITAL</span>
+                        <h2>Histórico de observações</h2>
+                    </div>
+                </div>
+
+                <div class="history-card">
+
+                    <div class="history-toolbar">
+                        <input
+                            type="search"
+                            id="busca"
+                            placeholder="Pesquisar área ou categoria..."
+                            aria-label="Pesquisar registros"
+                        >
+                        <span id="contadorHistorico">0 registros</span>
+                    </div>
+
+                    <div id="listaRegistros">
+                        <div class="empty-state">
+                            <span>🌱</span>
+                            <h3>Nenhum registro por enquanto</h3>
+                            <p>Suas observações aparecerão aqui.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="future-card">
+                <div class="future-icon">✦</div>
+                <div>
+                    <span class="eyebrow">PRÓXIMA EVOLUÇÃO</span>
+                    <h2>O futuro da análise agrícola começa aqui.</h2>
+                    <p>
+                        A integração com inteligência artificial está
+                        prevista para uma próxima etapa do AgroGuard,
+                        ampliando as possibilidades de acompanhamento
+                        e análise das imagens.
+                    </p>
+                </div>
+                <span class="future-tag">EM DESENVOLVIMENTO</span>
+            </section>
+
+        </section>
+
+        <footer class="footer">
+            <strong>AgroGuard</strong>
+            <p>Tecnologia, inovação e valorização do pequeno agricultor.</p>
+            <small>© 2026 · Todos os direitos reservados.</small>
+        </footer>
+
+    </main>
+</div>
+
+<script src="./script.js"></script>
 
 </body>
 </html>
+
